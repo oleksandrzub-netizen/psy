@@ -1,0 +1,6 @@
+{
+  "name": "Наталя Кучеренко — психотерапевтка та супервізорка",
+  "description": "Індивідуальна психотерапія та супервізія онлайн у гештальт-підході, схема-терапії, EMDR, Brainspotting та Somatic Experiencing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
